@@ -1,0 +1,20 @@
+{
+  "name": "feishu-schedule-message",
+  "version": "1.0.0",
+  "description": "飞书定时消息 Tampermonkey 脚本",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "packageManager": "pnpm@9.15.3",
+  "keywords": ["tampermonkey", "feishu", "userscript"],
+  "author": "赵天雄",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.4.11",
+    "vite-plugin-monkey": "^5.0.6"
+  }
+}
